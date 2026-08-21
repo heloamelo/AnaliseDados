@@ -57,4 +57,6 @@ A interface foi construída com componentes nativos do **Streamlit**:
 
 ### 1. Clonar o Repositório
 ```bash
-git clone [https://github.com/seu-usuario/DashboardEletronicos.git](https://github.com/seu-usuario/DashboardEletronicos.git)
+git clo(git clone [https://github.com/seu-usuario/DashboardEletronicos.git](https://github.com/seu-usuario/DashboardEletronicos.git))
+
+nome : helao pereira de melo
